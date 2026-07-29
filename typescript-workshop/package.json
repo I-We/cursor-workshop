@@ -8,7 +8,7 @@
     "start": "tsx app/server.ts"
   },
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "marked": "^12.0.2",
     "nunjucks": "^3.2.4"
   },
